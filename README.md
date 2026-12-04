@@ -22,7 +22,7 @@
 ## 기술 스택 :hammer_and_pick:
 
 - language: Typescript
-- framework: Next.js(v14)
+- framework: Next.js(v16)
 - 상태관리: Jotai
 - css: tailwind CSS, css
 - animation: framer-emotion
