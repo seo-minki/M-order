@@ -2,6 +2,9 @@
   "name": "m-order",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": "26.x"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -11,7 +14,7 @@
   "dependencies": {
     "@tosspayments/payment-widget-sdk": "^0.10.2",
     "framer-motion": "^14.14.0",
-    "jotai": "^2.20.3",
+    "jotai": "^3.1.0",
     "lottie-web": "^5.13.0",
     "next": "16.5.0",
     "react": "^19.3.1",
@@ -19,7 +22,7 @@
     "sharp": "^0.35.6"
   },
   "devDependencies": {
-    "@types/node": "^20",
+    "@types/node": "^26",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "autoprefixer": "^10.0.1",
