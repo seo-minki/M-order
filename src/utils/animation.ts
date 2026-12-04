@@ -5,7 +5,7 @@ export const SlideUp = {
   animate: { y: 0 },
   exit: { y: "100%" },
   transition: { ease: "easeIn", duration: 0.3 },
-};
+} as const;
 
 export const SlideLeftAndOpacity = {
   initial: { opacity: 0, x: 40 },
