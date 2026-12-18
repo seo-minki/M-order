@@ -26,7 +26,7 @@
 - 상태관리: Jotai
 - css: tailwind CSS, css
 - animation: framer-emotion
-- node ver: 26.14.0
+- node ver: 26.15.1
 
 ## 프로젝트 구조 :card_index_dividers:
 
